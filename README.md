@@ -34,4 +34,4 @@ I care about what someone else can check after the demo is over. In these projec
 
 ## Technical focus
 
-`Python` · `Scala` · `JavaFX / ScalaFX` · `JavaScript` · `HTML / CSS` · `OpenCV` · `scikit-learn` · `XGBoost` · `ChromaDB` · `MCP / JSON-RPC` · `UML` · `Git`
+`Python` · `Lean 4` · `Scala` · `JavaFX / ScalaFX` · `JavaScript` · `HTML / CSS` · `OpenCV` · `scikit-learn` · `XGBoost` · `ChromaDB` · `MCP / JSON-RPC` · `UML` · `Git`
