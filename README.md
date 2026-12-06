@@ -1,8 +1,8 @@
 # Jevint Felixciano
 
-Computer science graduate building practical software across applied AI, computer vision, machine learning, and interactive systems. I also do independent research in optimization.
+Computer science graduate and independent researcher in optimization. My software projects span applied AI, computer vision, machine learning, and interactive systems.
 
-I enjoy turning ambiguous requirements into focused products. I start by defining what the system needs to do, build the core workflow, and test the parts most likely to fail. The projects below span university and self-directed work, from source-linked search tools to a research paper with proofs you can check.
+I enjoy turning ambiguous requirements into working software by defining the core workflow and testing the parts most likely to fail. My university and self-directed projects range from source-linked search tools to a research paper with proofs you can check.
 
 ## Featured research
 
