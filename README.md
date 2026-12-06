@@ -2,7 +2,7 @@
 
 Computer science graduate and independent researcher in optimization. My software projects span applied AI, computer vision, machine learning, and interactive systems.
 
-I enjoy turning ambiguous requirements into working software by defining the core workflow and testing the parts most likely to fail. My university and self-directed projects range from source-linked search tools to a research paper with proofs you can check.
+I enjoy turning ambiguous requirements into working software by defining the core workflow and testing the parts most likely to fail. My university and self-directed projects range from source-linked search tools to a research paper with proofs you can check. For the public portfolio, I removed private material and assets I didn't have permission to redistribute.
 
 ## Featured research
 
