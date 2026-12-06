@@ -18,9 +18,9 @@ On a synthetic 128-dimensional instance, the pair in the paper has worst-case re
 
 | Project | What you can inspect |
 | --- | --- |
-| [University Programme RAG MCP Server](https://github.com/Jevintlie/rag-mcp-server) | Follow a university programme page from ingestion and schema validation into a ChromaDB index and a source-linked search result. |
-| [Student Dropout and Academic Success Prediction](https://github.com/Jevintlie/student-dropout-ml) | Compare class weighting and resampling in a multiclass benchmark designed to keep evaluation data out of training. |
-| [Privacy-Aware Video Processing Pipeline](https://github.com/Jevintlie/opencv-video-pipeline) | Tested OpenCV operations for face anonymization, enhancement, and compositing, adapted from group coursework. |
+| [**University Programme RAG MCP Server**](https://github.com/Jevintlie/rag-mcp-server) | A source-linked retrieval service that validates university programme records against JSON Schema, indexes them in ChromaDB, and exposes them through MCP search tools. Includes deterministic ingestion, offline tests, and configurable data paths. |
+| [**Student Dropout and Academic Success Prediction**](https://github.com/Jevintlie/student-dropout-ml) | A leakage-aware multiclass benchmark for predicting dropout, continued enrollment, and graduation. It uses class weighting and resampling within training folds, documents dataset provenance, and explains the limits of using these results for student-level decisions. |
+| [**Privacy-Aware Video Processing Pipeline**](https://github.com/Jevintlie/opencv-video-pipeline) | A reusable OpenCV command-line pipeline for video enhancement, face anonymization, compositing, transitions, and branded output. Refactored from group coursework into image operations that can be tested without the original private footage. |
 
 ## Software and design
 
