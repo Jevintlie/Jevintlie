@@ -1,6 +1,8 @@
 # Jevint Felixciano
 
-I'm a computer science graduate and independent researcher. I work on optimization, applied AI, and interactive software. A question I keep coming back to is **what would convince me that a result is right?** Sometimes that means tracing an answer back to its source. Sometimes it means finding a counterexample. For my first preprint, it meant proving how much better *any* competing solution could be.
+Computer science graduate building practical software across applied AI, computer vision, machine learning, and interactive systems. I also do independent research in optimization.
+
+I enjoy turning ambiguous requirements into focused products. I start by defining what the system needs to do, build the core workflow, and test the parts most likely to fail. The projects below span university and self-directed work, from source-linked search tools to a research paper with proofs you can check.
 
 ## Featured research
 
