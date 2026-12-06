@@ -14,11 +14,17 @@ On a synthetic 128-dimensional instance, the pair in the paper has worst-case re
 
 ## Applied AI and data
 
-| Project | What you can inspect |
-| --- | --- |
-| [University Programme RAG MCP Server](https://github.com/Jevintlie/rag-mcp-server) | Follow a university programme page from ingestion and schema validation into a ChromaDB index and a source-linked search result. |
-| [Student Dropout and Academic Success Prediction](https://github.com/Jevintlie/student-dropout-ml) | Compare class weighting and resampling in a multiclass benchmark designed to keep evaluation data out of training. |
-| [Privacy-Aware Video Processing Pipeline](https://github.com/Jevintlie/opencv-video-pipeline) | Tested OpenCV operations for face anonymization, enhancement, and compositing, adapted from group coursework. |
+### [University Programme RAG MCP Server](https://github.com/Jevintlie/rag-mcp-server)
+
+A prospective student asking about annual fees needs a different part of a programme page than someone asking which modules run in Year 2. For my capstone, I built the retrieval service behind a university-enquiry assistant. I kept the source URL with each programme record and indexed the content by section and year. The offline tests show how those two questions turn into different search filters. [Query-routing tests](https://github.com/Jevintlie/rag-mcp-server/blob/6c0ac9b1a1dbb6d6a9e225dc2a70af7d6f89c709/tests/test_search.py)
+
+### [Student Dropout and Academic Success Prediction](https://github.com/Jevintlie/student-dropout-ml)
+
+My coursework prototype oversampled the data before cross-validation. That could let a validation student's data influence the synthetic examples used for training. I rebuilt the pipeline so resampling happens inside each training fold and set aside 20% of the data for a final test. On that holdout, the published quick run scored 0.703 macro F1 for random forest and 0.692 for logistic regression, giving equal weight to dropout, continued enrollment, and graduation. [Evaluation code](https://github.com/Jevintlie/student-dropout-ml/blob/90e69366860b205f5b35f42bda3c4f74ff3f8c23/student_dropout_predictor.py) · [Recorded scores](https://github.com/Jevintlie/student-dropout-ml/blob/90e69366860b205f5b35f42bda3c4f74ff3f8c23/artifacts/metrics.csv)
+
+### [Privacy-Aware Video Processing Pipeline](https://github.com/Jevintlie/opencv-video-pipeline)
+
+A face detector can miss a frame even when the face is visible on either side of it. In the OpenCV pipeline from a group project I led, the blur step checks the preceding and following frames when the current frame has no detections. In the test, two face regions appear before the gap, only one has a nearby match afterward, and only that region is carried forward for blurring. [Face-smoothing test](https://github.com/Jevintlie/opencv-video-pipeline/blob/c82a90aadcec5dcdd4c4123014b6b18068082e11/tests/test_video_pipeline.py)
 
 ## Software and design
 
