@@ -31,3 +31,7 @@ On a synthetic 128-dimensional instance, the pair in the paper has worst-case re
 | [Smart Vehicle Performance System](https://github.com/Jevintlie/smart-vehicle-performance-system) | Traces a vehicle telemetry concept from requirements and UX decisions to cloud services and UML models. The case study identifies my leadership and individual contributions within the group project. |
 
 I care about what someone else can check after the demo is over. In these projects that means keeping data provenance visible, testing the parts that can fail, and documenting the limits alongside the results.
+
+## Technical focus
+
+`Python` · `Scala` · `JavaFX / ScalaFX` · `JavaScript` · `HTML / CSS` · `OpenCV` · `scikit-learn` · `XGBoost` · `ChromaDB` · `MCP / JSON-RPC` · `UML` · `Git`
