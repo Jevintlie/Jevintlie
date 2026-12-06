@@ -24,8 +24,10 @@ On a synthetic 128-dimensional instance, the pair in the paper has worst-case re
 
 ## Software and design
 
-- **[Snakie](https://github.com/Jevintlie/Snakie)** is a ScalaFX desktop game with difficulty modes and persistent scores. The game logic can be tested independently of the interface.
-- **[Zephyrus G14 Product Study](https://jevintlie.github.io/ROG/)** is a responsive product microsite with original CSS artwork, built with semantic HTML, CSS, and vanilla JavaScript. [Source](https://github.com/Jevintlie/ROG)
-- **[Smart Vehicle Performance System](https://github.com/Jevintlie/smart-vehicle-performance-system)** traces a vehicle telemetry concept from requirements and UX decisions to cloud services and UML models. The case study identifies my leadership and individual contributions within the group project.
+| Project | What you can inspect |
+| --- | --- |
+| [Snakie](https://github.com/Jevintlie/Snakie) | A ScalaFX desktop game with difficulty modes and persistent scores. The game logic can be tested independently of the interface. |
+| [Zephyrus G14 Product Study](https://jevintlie.github.io/ROG/) | A responsive product microsite with original CSS artwork, built with semantic HTML, CSS, and vanilla JavaScript. [Source](https://github.com/Jevintlie/ROG) |
+| [Smart Vehicle Performance System](https://github.com/Jevintlie/smart-vehicle-performance-system) | Traces a vehicle telemetry concept from requirements and UX decisions to cloud services and UML models. The case study identifies my leadership and individual contributions within the group project. |
 
 I care about what someone else can check after the demo is over. In these projects that means keeping data provenance visible, testing the parts that can fail, and documenting the limits alongside the results.
