@@ -1,28 +1,27 @@
 # Jevint Felixciano
 
-Computer Science graduate building practical software across applied AI, computer vision, machine learning, and interactive systems.
+I'm a computer science graduate and independent researcher. I work on optimization, applied AI, and interactive software. A question I keep coming back to is **what would convince me that a result is right?** Sometimes that means tracing an answer back to its source. Sometimes it means finding a counterexample. For my first preprint, it meant proving how much better *any* competing solution could be.
 
-I enjoy turning ambiguous requirements into focused products: defining the system, implementing the core workflow, testing the risky parts, and presenting the result clearly. The projects below are refined editions of university and self-directed work, with private material, generated output, and unlicensed assets removed.
+## Featured research
+
+**[Finite Menus of Spectral Subspaces](https://github.com/Jevintlie/finite-spectral-menus)**
+
+Suppose you must choose two measurement subspaces before you know the resource price. Once the price is known, you can use the cheaper one. How close can those two choices get to the best pair anyone could have picked?
+
+On a synthetic 128-dimensional instance, the pair in the paper has worst-case regret **within 0.006% of the best possible pair**. The proof covers every price in the interval. You can inspect the two saved presets, the numerical certificate, and the Lean theorem behind that sentence. [Paper (PDF)](https://github.com/Jevintlie/finite-spectral-menus/releases/download/v1.1.1/main.pdf) · [Zenodo preprint](https://doi.org/10.5281/zenodo.24867283) · [Proof of the bound](https://github.com/Jevintlie/finite-spectral-menus/blob/v1.1.1/formal/GridMenu.lean)
 
 ## Applied AI and data
 
-- **[University Programme RAG MCP Server](https://github.com/Jevintlie/rag-mcp-server)** — A source-linked retrieval service that turns programme pages into validated records, ChromaDB indexes, and MCP search tools. Includes deterministic ingestion, JSON Schema validation, offline tests, and configurable data paths.
-- **[Student Dropout and Academic Success Prediction](https://github.com/Jevintlie/student-dropout-ml)** — A leakage-aware multiclass benchmark using class-weighted and resampled pipelines. The repository documents dataset provenance, reproducible evaluation, and the limits of using educational data for real decisions.
-- **[Privacy-Aware Video Processing Pipeline](https://github.com/Jevintlie/opencv-video-pipeline)** — A reusable OpenCV command-line pipeline for enhancement, face anonymization, compositing, transitions, and branded output. Refactored from group coursework into tested image operations without publishing private footage.
+| Project | What you can inspect |
+| --- | --- |
+| [University Programme RAG MCP Server](https://github.com/Jevintlie/rag-mcp-server) | Follow a university programme page from ingestion and schema validation into a ChromaDB index and a source-linked search result. |
+| [Student Dropout and Academic Success Prediction](https://github.com/Jevintlie/student-dropout-ml) | Compare class weighting and resampling in a multiclass benchmark designed to keep evaluation data out of training. |
+| [Privacy-Aware Video Processing Pipeline](https://github.com/Jevintlie/opencv-video-pipeline) | Tested OpenCV operations for face anonymization, enhancement, and compositing, adapted from group coursework. |
 
-## Software and product work
+## Software and design
 
-- **[Snakie](https://github.com/Jevintlie/Snakie)** — A ScalaFX desktop game with separated game logic, score persistence, difficulty modes, automated tests, and a documented architecture.
-- **[Zephyrus G14 Product Study](https://jevintlie.github.io/ROG/)** — A responsive, accessible product microsite rebuilt from foundational web coursework using semantic HTML, modern CSS, vanilla JavaScript, and original CSS artwork. **[Source](https://github.com/Jevintlie/ROG)**
-- **[Smart Vehicle Performance System](https://github.com/Jevintlie/smart-vehicle-performance-system)** — A product and system-design case study connecting requirements, UX decisions, vehicle telemetry, cloud services, analytics, and UML models. The repository clearly separates my leadership and individual artifacts from shared group work.
+- **[Snakie](https://github.com/Jevintlie/Snakie)** is a ScalaFX desktop game with difficulty modes and persistent scores. The game logic can be tested independently of the interface.
+- **[Zephyrus G14 Product Study](https://jevintlie.github.io/ROG/)** is a responsive product microsite with original CSS artwork, built with semantic HTML, CSS, and vanilla JavaScript. [Source](https://github.com/Jevintlie/ROG)
+- **[Smart Vehicle Performance System](https://github.com/Jevintlie/smart-vehicle-performance-system)** traces a vehicle telemetry concept from requirements and UX decisions to cloud services and UML models. The case study identifies my leadership and individual contributions within the group project.
 
-## Working principles
-
-- Build the smallest system that demonstrates the idea honestly.
-- Keep domain logic testable and external dependencies replaceable.
-- Treat accessibility, privacy, attribution, and reproducibility as engineering requirements.
-- Document limitations and trade-offs instead of hiding them behind presentation polish.
-
-## Technical focus
-
-`Python` · `Scala` · `JavaFX / ScalaFX` · `JavaScript` · `HTML / CSS` · `OpenCV` · `scikit-learn` · `XGBoost` · `ChromaDB` · `MCP / JSON-RPC` · `UML` · `Git`
+I care about what someone else can check after the demo is over. In these projects that means keeping data provenance visible, testing the parts that can fail, and documenting the limits alongside the results.
